@@ -1,0 +1,390 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Dark theme variables */
+  --dark-bg-primary: #222831;
+  --dark-bg-secondary: #1A1F25;
+  --dark-bg-card: #393E46;
+  --dark-text-primary: #F8FAFC;
+  --dark-text-secondary: #94a3b8;
+  --dark-accent: #ef4444;
+  --dark-border: #334155;
+  
+  /* Light theme variables */
+  --light-bg-primary: #F8FAFC;
+  --light-bg-secondary: #E2E8F0;
+  --light-bg-card: #D9EAFD;
+  --light-bg-component: #BCCCDC;
+  --light-text-primary: #111827;
+  --light-text-secondary: #4b5563;
+  --light-accent: #3b82f6;
+  --light-border: #cbd5e1;
+
+  /* Fix container max-width - make it actually apply to all containers */
+  --container-width: 100%;
+}
+
+/* Apply consistent background color to the entire application */
+@layer base {
+  body {
+    @apply bg-[#222831] text-gray-200;
+  }
+  
+  /* Ensure nested elements with background colors also follow the theme */
+  .bg-black {
+    @apply bg-[#1A1F25];
+  }
+  
+  .bg-light-bg-secondary {
+    background-color: var(--light-bg-secondary);
+  }
+  
+  /* Add consistent styling for cards and containers */
+  .bg-card {
+    @apply bg-[#393E46];
+  }
+  
+  /* Light mode overrides */
+  .light-mode body {
+    @apply bg-[#F8FAFC] text-gray-900;
+  }
+  
+  .light-mode .bg-black {
+    @apply bg-[#D9EAFD];
+  }
+  
+  .light-mode .bg-card {
+    @apply bg-[#D9EAFD];
+  }
+  
+  /* Navbar styling for light mode */
+  .light-mode .navbar {
+    @apply bg-[#F8FAFC] text-gray-800 border-b border-gray-200 shadow;
+  }
+  
+  .light-mode .border-gray-700\/50 {
+    @apply border-gray-300;
+  }
+  
+  /* Text colors for light mode */
+  .light-mode .text-gray-300 {
+    @apply text-gray-800;
+  }
+  
+  .light-mode .text-gray-400 {
+    @apply text-gray-700;
+  }
+  
+  .light-mode .text-white {
+    @apply text-gray-900;
+  }
+  
+  .light-mode .bg-red-900\/80 {
+    @apply bg-blue-500 hover:bg-blue-600;
+  }
+  
+  /* Text color overrides for light mode */
+  .light-mode .text-red-400 {
+    @apply text-blue-500;
+  }
+  
+  .light-mode .text-red-500 {
+    @apply text-blue-600;
+  }
+  
+  .light-mode .text-red-600 {
+    @apply text-blue-700;
+  }
+  
+  /* Gradient colors for light mode */
+  .light-mode .from-red-900\/20 {
+    @apply from-blue-300/20;
+  }
+  
+  .light-mode .to-red-900\/40 {
+    @apply to-blue-400/40;
+  }
+  
+  /* Border colors for light mode */
+  .light-mode .border-gray-800 {
+    @apply border-gray-300;
+  }
+
+  .light-mode .border-red-800 {
+    @apply border-blue-300;
+  }
+  
+  /* Component backgrounds for light mode */
+  .light-mode .bg-gray-900 {
+    @apply bg-[#BCCCDC];
+  }
+  
+  .light-mode .bg-gray-700\/50 {
+    @apply bg-gray-200;
+  }
+  
+  /* Card backgrounds for light mode */
+  .light-mode .bg-\[\#393E46\] {
+    @apply bg-[#D9EAFD];
+  }
+  
+  /* Button overrides for light mode */
+  .light-mode .bg-red-900\/50 {
+    @apply bg-blue-600;
+  }
+
+  .light-mode .bg-red-900\/50:hover {
+    @apply bg-blue-700;
+  }
+
+  /* Button overrides for light mode */
+  .light-mode .bg-red-900\/30 {
+    @apply bg-blue-600/30;
+  }
+
+  .light-mode .bg-red-900\/30:hover {
+    @apply bg-blue-700/60;
+  }
+}
+
+/* Ensure consistent container widths in both modes */
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Fix container width to take more screen space */
+@media (min-width: 1024px) {
+  .container {
+    max-width: 90%;
+    width: 90%;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .container {
+    max-width: 95%;
+    width: 95%;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
+
+/* Adjust container width settings */
+.container {
+  width: 100% !important;
+  max-width: 100% !important;
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+}
+
+@media (min-width: 640px) {
+  .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
+
+.container, .container-fluid, div[class^="container"] {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  padding-left: 1rem !important;
+  padding-right: 1rem !important;
+}
+
+@media (min-width: 640px) {
+  .container, .container-fluid, div[class^="container"] {
+    padding-left: 1.5rem !important;
+    padding-right: 1.5rem !important;
+  }
+}
+
+/* Fix page padding for all pages */
+.px-6 {
+  padding-left: 0.5rem !important;
+  padding-right: 0.5rem !important;
+}
+
+@media (min-width: 640px) {
+  .px-6 {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+}
+
+/* Make sure tables and grids use full width */
+.min-w-full {
+  min-width: 100% !important;
+  width: 100% !important;
+}
+
+/* Ensure page elements take maximum width */
+.w-full {
+  width: 100% !important;
+}
+
+/* Ensure page elements extend closer to the edges */
+.pt-20 {
+  padding-top: 5rem;
+}
+
+/* Make Cards Grid use more horizontal space */
+.card-grid-container {
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}
+
+/* Additional light mode overrides */
+.light-mode .bg-\[\#222831\] {
+  @apply bg-[#F8FAFC];
+}
+
+.light-mode .bg-\[\#1A1F25\] {
+  @apply bg-[#D9EAFD];
+}
+
+.light-mode .bg-black\/30 {
+  @apply bg-[#BCCCDC]/30;
+}
+
+.light-mode .bg-black\/40 {
+  @apply bg-[#E2E8F0];
+}
+
+.light-mode .bg-black\/60 {
+  @apply bg-[#BCCCDC]/60;
+}
+
+/* Card content and headers */
+.light-mode .card-title {
+  @apply text-gray-900;
+}
+
+.light-mode .card-content {
+  @apply text-gray-700;
+}
+
+/* Fix filter boxes and stats boxes */
+.light-mode .filter-container {
+  @apply bg-[#D9EAFD] border-gray-300;
+}
+
+.light-mode .stats-container {
+  @apply bg-[#D9EAFD] border-gray-300;
+}
+
+/* Fix the dark backgrounds in card list items */
+.light-mode .card-list-item {
+  @apply bg-[#D9EAFD];
+}
+
+/* Override specific background colors that might be inline */
+.light-mode [style*="background-color"] {
+  background-color: var(--light-bg-card) !important;
+}
+
+.light-mode [style*="color: white"] {
+  color: var(--light-text-primary) !important;
+}
+
+/* Pulse animation */
+@keyframes pulse {
+  0% {
+    opacity: 0.6;
+  }
+  50% {
+    opacity: 0.8;
+  }
+  100% {
+    opacity: 0.6;
+  }
+}
+
+.pulse-animation {
+  animation: pulse 2s infinite ease-in-out;
+}
+
+.delay-75 {
+  animation-delay: 0.75s;
+}
+
+.delay-150 {
+  animation-delay: 1.5s;
+}
+
+.delay-300 {
+  animation-delay: 3s;
+}
+
+/* Fade in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.3s ease-out forwards;
+}
+
+/* Custom gradient classes for the AI card */
+.dark-gradient {
+  background: linear-gradient(to right, #1F2937, #201424);
+}
+
+.light-gradient {
+  background: linear-gradient(to right, #93C5FD, #1D4ED8); 
+}
+
+/* Ensure gradient doesn't remain in light mode */
+.light-mode .dark-gradient {
+  background: none;
+}
+
+/* Custom scrollbar for a more polished look */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(15, 15, 15, 0.3);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 59, 59, 0.5);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 59, 59, 0.7);
+}
+
+/* Light mode scrollbar */
+.light-mode ::-webkit-scrollbar-track {
+  background: rgba(226, 232, 240, 0.5);
+  border-radius: 4px;
+}
+
+.light-mode ::-webkit-scrollbar-thumb {
+  background: rgba(59, 130, 246, 0.5);
+  border-radius: 4px;
+}
+
+.light-mode ::-webkit-scrollbar-thumb:hover {
+  background: rgba(59, 130, 246, 0.7);
+}
