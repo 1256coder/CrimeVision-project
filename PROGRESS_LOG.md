@@ -6,3 +6,4 @@
 | 2026-12-03 | Safest path algorithm, data fetcher and route | Taha | None | Add Supabase client and analytics route | https://github.com/1256coder/CrimeVision-project/commit/9b9b633bfe53675427096b35762d23a7988ed518 |
 | 2026-12-03 | Frontend project setup: React + Vite, Tailwind, ESLint config | Ishan | None | Add auth context, login/registration pages and protected routes | https://github.com/1256coder/CrimeVision-project/commit/5be0e19 |
 | 2026-12-04 | Authentication and routing: auth context, Supabase client, login/registration pages, protected routes | Ishan | None | Add navbar, sidebar, UI components, landing page and dashboard | https://github.com/1256coder/CrimeVision-project/commit/057902c |
+| 2026-12-04 | Supabase client, analytics route, auth route, smoke test | Taha | None | Add Mongo/Redis clients, Gemini, AI route, server entry | https://github.com/1256coder/CrimeVision-project/commit/5aaaf7c |
