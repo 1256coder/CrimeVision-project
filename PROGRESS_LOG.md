@@ -7,3 +7,4 @@
 | 2026-12-03 | Frontend project setup: React + Vite, Tailwind, ESLint config | Ishan | None | Add auth context, login/registration pages and protected routes | https://github.com/1256coder/CrimeVision-project/commit/5be0e19 |
 | 2026-12-04 | Authentication and routing: auth context, Supabase client, login/registration pages, protected routes | Ishan | None | Add navbar, sidebar, UI components, landing page and dashboard | https://github.com/1256coder/CrimeVision-project/commit/057902c |
 | 2026-12-04 | Supabase client, analytics route, auth route, smoke test | Taha | None | Add Mongo/Redis clients, Gemini, AI route, server entry | https://github.com/1256coder/CrimeVision-project/commit/5aaaf7c |
+| 2026-12-05 | MongoDB, Redis and Gemini clients, AI route, server entry, Render config | Taha | None | Write README and database docs | https://github.com/1256coder/CrimeVision-project/commit/0e976af |
