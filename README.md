@@ -102,3 +102,17 @@ Set `REDIS_URL` to a Redis instance. Redis caches AI prediction results, and eac
 | `GEMINI_API_KEY` | Google Gemini API key |
 | `ORS_API_KEY` | OpenRouteService API key |
 | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` | Google OAuth credentials |
+
+## Backend API Overview
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/api/crimes`, `/api/criminals`, `/api/victims` | Crime, criminal and victim records |
+| GET | `/api/areas`, `/api/stations`, `/api/crime-locations` | Areas, stations and crime locations |
+| GET | `/api/community-reports` | Community reports |
+| GET | `/api/community-reports/:id/comments` | Comments on a report |
+| GET | `/api/analytics/...` | Analytics: `crimes-by-type`, `crimes-by-area`, `crimes-trend`, `crime-time-distribution`, `crimes-vs-arrests`, `victim-age-distribution`, `criminal-age-distribution`, `crime-area-correlation` |
+| POST | `/api/ai/predict-crime-patterns` | Generate AI crime predictions |
+| GET | `/api/ai/cached-predictions` | Read cached predictions |
+| POST | `/api/ai/refresh-predictions` | Refresh cached predictions |
+| POST | `/api/calculate-safest-path` | Calculate the safest route |
