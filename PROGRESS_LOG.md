@@ -9,3 +9,4 @@
 | 2026-12-04 | Supabase client, analytics route, auth route, smoke test | Taha | None | Add Mongo/Redis clients, Gemini, AI route, server entry | https://github.com/1256coder/CrimeVision-project/commit/5aaaf7c |
 | 2026-12-05 | MongoDB, Redis and Gemini clients, AI route, server entry, Render config | Taha | None | Write README and database docs | https://github.com/1256coder/CrimeVision-project/commit/0e976af |
 | 2026-12-05 | Layout and UI: navbar, sidebar, animated UI components, landing page, dashboard | Ishan | None | Add crime/record/station forms, location pickers, data management and community reports pages | https://github.com/1256coder/CrimeVision-project/commit/7390e2d |
+| 2026-12-06 | README (description, install, database setup, API), port fix in env template | Taha | env template had the wrong port | Final review and v1.0 tag | https://github.com/1256coder/CrimeVision-project/commit/8e52981 |
