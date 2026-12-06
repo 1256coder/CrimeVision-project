@@ -116,3 +116,14 @@ Set `REDIS_URL` to a Redis instance. Redis caches AI prediction results, and eac
 | GET | `/api/ai/cached-predictions` | Read cached predictions |
 | POST | `/api/ai/refresh-predictions` | Refresh cached predictions |
 | POST | `/api/calculate-safest-path` | Calculate the safest route |
+
+## Members
+
+| Name | GitHub | Contribution |
+|---|---|---|
+| Taha Ali | [1256coder](https://github.com/1256coder) | Backend, database setup and documentation |
+| Ishan | [Ishandev2709](https://github.com/Ishandev2709) | Frontend |
+
+## Project History
+
+The base code of CrimeVision was developed before this repository was created. It was imported into this repository in stages, and the commits show the files added in each stage together with the improvements, tests and documentation added afterwards. Weekly progress is recorded in `PROGRESS_LOG.md`.
