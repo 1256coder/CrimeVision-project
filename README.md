@@ -63,3 +63,42 @@ npm run dev
 Fill in `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` in `frontend/.env`. The app opens at http://localhost:4000. The frontend sends its API requests to http://localhost:3000 (set in `frontend/src/utils/apiConfig.js`), so keep the backend running.
 
 Never commit `.env` files. They are listed in `.gitignore`.
+
+## Database Setup
+
+CrimeVision uses three data stores.
+
+### Supabase (PostgreSQL)
+Create a Supabase project and add these tables:
+
+| Table | Purpose |
+|---|---|
+| `crimes` | Crime records |
+| `criminals` | Criminal records |
+| `victims` | Victim records |
+| `crime_criminal` | Links crimes to criminals |
+| `crime_victim` | Links crimes to victims |
+| `areas` | Areas and locations |
+| `stations` | Police stations |
+
+The backend also calls a database function named `insert_crime_with_relations` to add a crime together with its criminals and victims in one step. Copy the project URL and the API key from Supabase Settings, then place them in `SUPABASE_URL` and `SUPABASE_KEY`.
+
+### MongoDB
+Create a MongoDB database (Atlas or local) and set `MONGODB_URL`. The backend uses two collections, which MongoDB creates automatically on first use:
+- `community_reports`
+- `report_comments`
+
+### Redis
+Set `REDIS_URL` to a Redis instance. Redis caches AI prediction results, and each cached entry expires after 24 hours by default.
+
+### Environment variables (backend)
+
+| Variable | Description |
+|---|---|
+| `PORT` | Server port (default 3000) |
+| `SUPABASE_URL`, `SUPABASE_KEY` | Supabase project connection |
+| `MONGODB_URL` | MongoDB connection string |
+| `REDIS_URL` | Redis connection string |
+| `GEMINI_API_KEY` | Google Gemini API key |
+| `ORS_API_KEY` | OpenRouteService API key |
+| `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` | Google OAuth credentials |
